@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e2b47af541ffd0dd0840fc3f24a2149e",
+    "content-hash": "13d2f2a8d241d8890d1259aa838c7652",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -5594,16 +5594,16 @@
         },
         {
             "name": "resend/resend-php",
-            "version": "v0.18.1",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/resend/resend-php.git",
-                "reference": "f20a9a50a7f705294af1662995c93bfd806fed3e"
+                "reference": "9088f169bfc8373ef52a061200c81912451750f0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/resend/resend-php/zipball/f20a9a50a7f705294af1662995c93bfd806fed3e",
-                "reference": "f20a9a50a7f705294af1662995c93bfd806fed3e",
+                "url": "https://api.github.com/repos/resend/resend-php/zipball/9088f169bfc8373ef52a061200c81912451750f0",
+                "reference": "9088f169bfc8373ef52a061200c81912451750f0",
                 "shasum": ""
             },
             "require": {
@@ -5645,9 +5645,9 @@
             ],
             "support": {
                 "issues": "https://github.com/resend/resend-php/issues",
-                "source": "https://github.com/resend/resend-php/tree/v0.18.1"
+                "source": "https://github.com/resend/resend-php/tree/v1.0.1"
             },
-            "time": "2025-07-04T00:12:53+00:00"
+            "time": "2025-11-18T18:01:57+00:00"
         },
         {
             "name": "spatie/temporary-directory",
